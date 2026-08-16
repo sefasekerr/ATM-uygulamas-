@@ -1,0 +1,7 @@
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\bin\Debug\tekrar.exe.config
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\bin\Debug\tekrar.exe
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\bin\Debug\tekrar.pdb
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\obj\Debug\tekrar.csproj.AssemblyReference.cache
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\obj\Debug\tekrar.csproj.CoreCompileInputs.cache
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\obj\Debug\tekrar.exe
+C:\Users\ARIBILGI\Desktop\ÖĞRENCİ YEDEK\sefaseker\tekrar\obj\Debug\tekrar.pdb
